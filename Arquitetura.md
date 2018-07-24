@@ -26,7 +26,7 @@ Propriedades comuns a todos os usuários
 
 ### `admin`
 
-Propriedades visíveis apenas para o(s) administradores.
+Propriedades visíveis apenas para o(s) administrador(es).
 
 | *property name*         | *description*              |
 |-------------------------|----------------------------|
